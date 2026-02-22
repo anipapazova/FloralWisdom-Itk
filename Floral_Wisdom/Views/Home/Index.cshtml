@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4 text-success fw-bold">Welcome to Floral Wisdom 🌸</h1>
+    <p class="lead">Discover plants, care tips, and build your own green paradise.</p>
+
+    <div class="mt-4">
+        <a asp-controller="Plant" asp-action="Index" class="btn btn-success btn-lg me-3">
+            Explore Plants
+        </a>
+        <a asp-controller="CareReminder" asp-action="Index" class="btn btn-outline-success btn-lg">
+            View Care Tips
+        </a>
+    </div>
+</div>
+
+<hr class="my-5" />
+
+<div class="row text-center">
+    <div class="col-md-4">
+        <h3>🌿 Plant Library</h3>
+        <p>Browse different types of plants and learn about their needs.</p>
+    </div>
+
+    <div class="col-md-4">
+        <h3>💧 Care Reminders</h3>
+        <p>Never forget to water or fertilize your plants again.</p>
+    </div>
+
+    <div class="col-md-4">
+        <h3>🧠 Floral Wisdom</h3>
+        <p>Smart suggestions tailored to your lifestyle.</p>
+    </div>
+</div>

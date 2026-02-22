@@ -1,0 +1,142 @@
+﻿/* GENERAL */
+
+body {
+	background-color: #f4f8f5;
+	font-family: Segoe UI, Arial;
+}
+
+.page-container {
+	margin-top: 30px;
+	margin-bottom: 40px;
+}
+
+
+/* NAVBAR */
+
+.custom-navbar {
+	background-color: #2f6f3e;
+}
+
+.navbar-brand {
+	font-size: 22px;
+}
+
+.nav-link {
+	color: white !important;
+	font-weight: 500;
+}
+
+	.nav-link:hover {
+		text-decoration: underline;
+	}
+
+
+/* BUTTONS */
+
+.btn-light {
+	background-color: white;
+	border-radius: 8px;
+}
+
+.btn-outline-light {
+	border-radius: 8px;
+}
+
+.btn-primary {
+	background-color: #2f6f3e;
+	border: none;
+	border-radius: 8px;
+}
+
+	.btn-primary:hover {
+		background-color: #255933;
+	}
+
+
+/* FORMS */
+
+.form-control {
+	border-radius: 8px;
+}
+
+form {
+	background-color: white;
+	padding: 25px;
+	border-radius: 12px;
+	box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+
+/* TABLES */
+
+table {
+	background-color: white;
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+th {
+	background-color: #2f6f3e;
+	color: white;
+}
+
+td, th {
+	padding: 12px;
+}
+
+
+/* HEADINGS */
+
+h1, h2, h3 {
+	color: #2f6f3e;
+	margin-bottom: 20px;
+}
+
+
+/* CARDS (for home page) */
+
+.card {
+	border-radius: 15px;
+	box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+.card-title {
+	color: #2f6f3e;
+}
+
+
+/* FOOTER */
+
+.footer {
+	background-color: #2f6f3e;
+	color: white;
+	padding: 10px;
+	position: fixed;
+	bottom: 0;
+	width: 100%;
+}
+
+.text-black{
+	color: black;
+}
+
+.manage-nav-link {
+	color: black;
+}
+
+	.manage-nav-link.active {
+		font-weight: bold;
+		color: #28a745;
+	}
+
+/* Profile navigation text color */
+.nav-pills .nav-link {
+	color: black !important;
+}
+
+	/* Active tab (Profile, Email, Password и т.н.) */
+	.nav-pills .nav-link.active {
+		color: black !important;
+	}
+

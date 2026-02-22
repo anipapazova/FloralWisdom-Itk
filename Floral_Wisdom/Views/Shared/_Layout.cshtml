@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Floral Wisdom</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow">
+            <div class="container">
+                <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                    🌿 Floral Wisdom
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Plant" asp-action="Index">Plants</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="CareReminder" asp-action="Index">Care Reminders</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="DiseaseReports" asp-action="Index">Disease Reports</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="UserRequest" asp-action="Index">User Requests</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Documentation">Documentation</a></li>
+                    </ul>
+
+                    <ul class="navbar-nav ms-auto">
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item me-2">
+                                <a class="btn btn-outline-light" asp-area="Identity" asp-page="/Account/Manage/Index">Profile</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-outline-light" asp-area="Identity" asp-page="/Account/Logout">Logout</a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item me-2">
+                                <a class="btn btn-outline-light" asp-area="Identity" asp-page="/Account/Login">Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-light" asp-area="Identity" asp-page="/Account/Register">Register</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-fill">
+        <div class="container mt-4">
+            @RenderBody()
+        </div>
+    </main>
+
+    <footer class="bg-success text-white py-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">🌿 Floral Wisdom</h5>
+                    <p class="small">Discover plants, get care reminders, and build your own green paradise with smart floral guidance.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a asp-controller="Home" asp-action="Index" class="text-white text-decoration-none">Home</a></li>
+                        <li><a asp-controller="Plant" asp-action="Index" class="text-white text-decoration-none">Plants</a></li>
+                        <li><a asp-controller="CareReminder" asp-action="Index" class="text-white text-decoration-none">Care Tips</a></li>
+                        <li><a asp-controller="Home" asp-action="Documentation" class="text-white text-decoration-none">Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">Contact</h5>
+                    <p class="small mb-1">📧 support@floralwisdom.com</p>
+                    <p class="small">📍 Sofia, Bulgaria</p>
+                </div>
+            </div>
+
+            <hr class="border-light" />
+            <div class="text-center small">© 2026 Floral Wisdom 🌸 | All rights reserved</div>
+        </div>
+    </footer>
+
+    <!-- Scripts (Local) -->
+    <script src="~/lib/jquery/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\controllers\\diseasereportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\controllers\\diseasereportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\controllers\\userrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\controllers\\userrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\home\\documentation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\home\\documentation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\userrequest\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\userrequest\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\userrequest\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\userrequest\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\controllers\\plantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\controllers\\plantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\userrequest\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\userrequest\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\userrequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\userrequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\diseasereports\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\diseasereports\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\areas\\identity\\pages\\account\\manage\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\areas\\identity\\pages\\account\\manage\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\diseasereports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\diseasereports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\plant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\plant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\carereminder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\carereminder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\plant\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\plant\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\diseasereports\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\diseasereports\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\plant\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\plant\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51139457-2681-4C87-866F-E38DD33597BC}|Floral_Wisdom.Services\\Floral_Wisdom.Services.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom.services\\implementations\\userrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51139457-2681-4C87-866F-E38DD33597BC}|Floral_Wisdom.Services\\Floral_Wisdom.Services.csproj|solutionrelative:floral_wisdom.services\\implementations\\userrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\diseasereports\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\diseasereports\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|c:\\users\\bonbo\\desktop\\school\\it\\floral_wisdom\\floral_wisdom\\views\\diseasereports\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDD33F5E-463E-44B5-B692-D2DC5F12A388}|Floral_Wisdom\\Floral_Wisdom.csproj|solutionrelative:floral_wisdom\\views\\diseasereports\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T21:47:35.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Floral_Wisdom\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-22T21:41:34.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlantController.cs",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Controllers\\PlantController.cs",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Controllers\\PlantController.cs",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Controllers\\PlantController.cs",
+              "RelativeToolTip": "Floral_Wisdom\\Controllers\\PlantController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T18:27:52.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Documentation.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Home\\Documentation.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\Home\\Documentation.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Home\\Documentation.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\Home\\Documentation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T19:31:12.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DiseaseReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Controllers\\DiseaseReportsController.cs",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Controllers\\DiseaseReportsController.cs",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Controllers\\DiseaseReportsController.cs",
+              "RelativeToolTip": "Floral_Wisdom\\Controllers\\DiseaseReportsController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAYwJUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T18:13:37.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\DiseaseReports\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Edit.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\DiseaseReports\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T19:14:37.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T20:20:33.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T18:02:06.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T21:17:29.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Controllers\\UserRequestController.cs",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Controllers\\UserRequestController.cs",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Controllers\\UserRequestController.cs",
+              "RelativeToolTip": "Floral_Wisdom\\Controllers\\UserRequestController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAmwJgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T20:28:10.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\UserRequest\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Edit.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\UserRequest\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T20:55:49.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\UserRequest\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Delete.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\UserRequest\\Delete.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T21:22:55.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Index.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\UserRequest\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Index.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\UserRequest\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T19:28:24.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Details.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\UserRequest\\Details.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\UserRequest\\Details.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\UserRequest\\Details.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T21:17:21.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Create.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\DiseaseReports\\Create.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Create.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\DiseaseReports\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T18:12:54.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\CareReminder\\Index.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\CareReminder\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\CareReminder\\Index.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\CareReminder\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T19:27:41.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Plant\\Index.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\Plant\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Plant\\Index.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\Plant\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T19:16:22.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "RelativeToolTip": "Floral_Wisdom\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAD8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T20:22:28.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Plant\\Details.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\Plant\\Details.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Plant\\Details.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\Plant\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T19:27:52.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Index.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\DiseaseReports\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Index.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\DiseaseReports\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T18:23:22.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom.Services\\Implementations\\UserRequestService.cs",
+              "RelativeDocumentMoniker": "Floral_Wisdom.Services\\Implementations\\UserRequestService.cs",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom.Services\\Implementations\\UserRequestService.cs",
+              "RelativeToolTip": "Floral_Wisdom.Services\\Implementations\\UserRequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T18:31:25.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Program.cs",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Program.cs",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Program.cs",
+              "RelativeToolTip": "Floral_Wisdom\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T18:42:05.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Plant\\Create.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\Plant\\Create.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\Plant\\Create.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\Plant\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T19:16:08.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\DiseaseReports\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Delete.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\DiseaseReports\\Delete.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T18:23:55.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Details.cshtml",
+              "RelativeDocumentMoniker": "Floral_Wisdom\\Views\\DiseaseReports\\Details.cshtml",
+              "ToolTip": "C:\\Users\\bonbo\\Desktop\\school\\it\\Floral_Wisdom\\Floral_Wisdom\\Views\\DiseaseReports\\Details.cshtml",
+              "RelativeToolTip": "Floral_Wisdom\\Views\\DiseaseReports\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T18:23:45.464Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
